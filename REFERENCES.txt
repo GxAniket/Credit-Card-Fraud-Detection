@@ -1,0 +1,4 @@
+References used in presentation:
+1. Kaggle / ULB-Worldline, Credit Card Fraud Detection dataset.
+2. A. Dal Pozzolo et al., "Credit Card Fraud Detection: A Realistic Modeling and a Novel Learning Strategy", IEEE TNNLS, 2018. DOI: 10.1109/TNNLS.2017.2736643.
+3. A. Dal Pozzolo et al., "Calibrating Probability with Undersampling for Unbalanced Classification", IEEE SSCI, 2015. DOI: 10.1109/SSCI.2015.33.
