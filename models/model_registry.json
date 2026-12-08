@@ -1,0 +1,128 @@
+{
+  "generated_at_utc": "2026-12-07T10:08:15.446316+00:00",
+  "target_column": "Class",
+  "feature_columns": [
+    "Time",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "primary_strategy": "class_weighted",
+  "best_overall": {
+    "strategy": "class_weighted",
+    "model_key": "xgboost",
+    "model_name": "XGBoost Classifier"
+  },
+  "strategies": {
+    "class_weighted": {
+      "logistic_regression": {
+        "display_name": "Logistic Regression",
+        "model_path": "D:\\Minor project\\Final Project\\credit-card-fraud-detection\\models\\class_weighted\\logistic_regression.joblib",
+        "optimal_threshold": 0.988234,
+        "default_threshold": 0.5,
+        "test_pr_auc": 0.68651,
+        "test_f1_tuned": 0.681818,
+        "test_recall_tuned": 0.789474,
+        "composite_score": 0.705695
+      },
+      "decision_tree": {
+        "display_name": "Decision Tree Classifier",
+        "model_path": "D:\\Minor project\\Final Project\\credit-card-fraud-detection\\models\\class_weighted\\decision_tree.joblib",
+        "optimal_threshold": 0.948676,
+        "default_threshold": 0.5,
+        "test_pr_auc": 0.56294,
+        "test_f1_tuned": 0.663462,
+        "test_recall_tuned": 0.726316,
+        "composite_score": 0.625772
+      },
+      "random_forest": {
+        "display_name": "Random Forest Classifier",
+        "model_path": "D:\\Minor project\\Final Project\\credit-card-fraud-detection\\models\\class_weighted\\random_forest.joblib",
+        "optimal_threshold": 0.291199,
+        "default_threshold": 0.5,
+        "test_pr_auc": 0.808543,
+        "test_f1_tuned": 0.83237,
+        "test_recall_tuned": 0.757895,
+        "composite_score": 0.805562
+      },
+      "xgboost": {
+        "display_name": "XGBoost Classifier",
+        "model_path": "D:\\Minor project\\Final Project\\credit-card-fraud-detection\\models\\class_weighted\\xgboost.joblib",
+        "optimal_threshold": 0.91018,
+        "default_threshold": 0.5,
+        "test_pr_auc": 0.827783,
+        "test_f1_tuned": 0.843373,
+        "test_recall_tuned": 0.736842,
+        "composite_score": 0.814272
+      }
+    },
+    "smote": {
+      "logistic_regression": {
+        "display_name": "Logistic Regression",
+        "model_path": "D:\\Minor project\\Final Project\\credit-card-fraud-detection\\models\\smote\\logistic_regression.joblib",
+        "optimal_threshold": 0.989687,
+        "default_threshold": 0.5,
+        "test_pr_auc": 0.677054,
+        "test_f1_tuned": 0.672646,
+        "test_recall_tuned": 0.789474,
+        "composite_score": 0.698216
+      },
+      "decision_tree": {
+        "display_name": "Decision Tree Classifier",
+        "model_path": "D:\\Minor project\\Final Project\\credit-card-fraud-detection\\models\\smote\\decision_tree.joblib",
+        "optimal_threshold": 0.987952,
+        "default_threshold": 0.5,
+        "test_pr_auc": 0.521224,
+        "test_f1_tuned": 0.686869,
+        "test_recall_tuned": 0.715789,
+        "composite_score": 0.60983
+      },
+      "random_forest": {
+        "display_name": "Random Forest Classifier",
+        "model_path": "D:\\Minor project\\Final Project\\credit-card-fraud-detection\\models\\smote\\random_forest.joblib",
+        "optimal_threshold": 0.806282,
+        "default_threshold": 0.5,
+        "test_pr_auc": 0.80416,
+        "test_f1_tuned": 0.790123,
+        "test_recall_tuned": 0.673684,
+        "composite_score": 0.773854
+      },
+      "xgboost": {
+        "display_name": "XGBoost Classifier",
+        "model_path": "D:\\Minor project\\Final Project\\credit-card-fraud-detection\\models\\smote\\xgboost.joblib",
+        "optimal_threshold": 0.989112,
+        "default_threshold": 0.5,
+        "test_pr_auc": 0.809026,
+        "test_f1_tuned": 0.822086,
+        "test_recall_tuned": 0.705263,
+        "composite_score": 0.792191
+      }
+    }
+  }
+}
